@@ -1,3 +1,6 @@
+> **This repository is archived.** CP-DFIR continues in **[jayveerv/DFIR-Framework-WebApp](https://github.com/jayveerv/DFIR-Framework-WebApp)** — framework, analyst console, collectors and evaluation in one place.
+> Live: **https://cp-dfir-console.onrender.com/**
+
 <div align="center">
 
 # Cross-Platform DFIR Framework
