@@ -26,7 +26,7 @@ from custody import CustodyLedger  # noqa: E402
 TITLE = ("A Scalable Cross-Platform DFIR Framework for Automated Evidence Collection, "
          "Correlation, and Cloud Forensic Investigation")
 AUTHOR = "Jayveer Vasava"
-ENROL = "2503032330032"
+ENROL = ""
 PROGRAM = "M.Tech CSE (Cyber Security), PIET, Parul University"
 GUIDES = "Guide: Dr. Ankita Gandhi · Co-guide: Dr. Kruti Kamal Sutaria"
 
