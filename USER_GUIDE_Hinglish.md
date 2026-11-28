@@ -1,7 +1,7 @@
 # Cross-Platform DFIR Framework (Phase-II Implementation)
 
 **Title:** A Scalable Cross-Platform DFIR Framework for Automated Evidence Collection, Correlation, and Cloud Forensic Investigation
-**Student:** Jayveer Vasava (2503032330032) | **Guides:** Dr. Ankita Gandhi, Dr. Kruti Kamal Sutaria
+**Student:** Jayveer Vasava | **Guides:** Dr. Ankita Gandhi, Dr. Kruti Kamal Sutaria
 
 Windows, Linux aur AWS ke logs se evidence collect karta hai, ek common format me laata hai, alag-alag platforms ke events ko ek attack
 timeline me jodta hai, aur har step ka hash-based chain of custody rakhta hai.
@@ -11,7 +11,7 @@ timeline me jodta hai, aur har step ka hash-based chain of custody rakhta hai.
 
 ---
 
-## ★ Live link (bina install ke): https://jayveerv.github.io/cross-platform-dfir-framework/
+## ★ Live link (bina install ke): https://cp-dfir-console.onrender.com/ (code: https://github.com/jayveervasava/DFIR-Framework-WebApp)
 
 Ye link kholo, log files drag & drop karo, analysis **browser me hi** hota hai: framework ka wahi Python code
 (Pyodide / WebAssembly se) visitor ke computer par chalta hai, files kahin upload nahi hoti. Pehli baar Python engine
