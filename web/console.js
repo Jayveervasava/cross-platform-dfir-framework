@@ -9,7 +9,7 @@ const sev = s => `<span class="badge b-${esc(String(s||"none").toLowerCase())}">
 const fmtB = n => n==null ? "" : n<1024 ? n+" B" : n<1048576 ? (n/1024).toFixed(1)+" KB" : (n/1048576).toFixed(1)+" MB";
 let INFO = {}, CUR = null, PICKED = [];
 const MODE = window.CPDFIR_MODE || "local";          // "local" = Flask server, "browser" = GitHub Pages + Pyodide
-const REPO = "https://github.com/jayveerv/cross-platform-dfir-framework";
+const REPO = "https://github.com/jayveervasava/DFIR-Framework-WebApp";
 const DASH = MODE === "browser" ? "dashboard.html" : "/dashboard";
 
 // ------------------------------------------------------------------ in-browser backend (Pyodide worker)
