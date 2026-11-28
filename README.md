@@ -1,4 +1,4 @@
-> **This repository is archived.** CP-DFIR continues in **[jayveerv/DFIR-Framework-WebApp](https://github.com/jayveerv/DFIR-Framework-WebApp)** — framework, analyst console, collectors and evaluation in one place.
+> **This repository is archived.** CP-DFIR continues in **[jayveervasava/DFIR-Framework-WebApp](https://github.com/jayveervasava/DFIR-Framework-WebApp)** — framework, analyst console, collectors and evaluation in one place.
 > Live: **https://cp-dfir-console.onrender.com/**
 
 <div align="center">
@@ -10,11 +10,10 @@
 M.Tech Dissertation (Phase II) · Computer Science & Engineering – Cyber Security
 Parul Institute of Engineering & Technology (PIET), Parul University
 
-**Jayveer Vasava** (2503032330032) · Guide: Dr. Ankita Gandhi · Co-guide: Dr. Kruti Kamal Sutaria
+**Jayveer Vasava** · Guide: Dr. Ankita Gandhi · Co-guide: Dr. Kruti Kamal Sutaria
 
-[**▶ Live console — upload logs and investigate in the browser**](https://jayveerv.github.io/cross-platform-dfir-framework/) ·
-[Evaluation dashboard](https://jayveerv.github.io/cross-platform-dfir-framework/dashboard.html) ·
-[Sample forensic report](https://jayveerv.github.io/cross-platform-dfir-framework/report_S1.html) ·
+[**▶ Live console — upload logs and investigate in the browser**](https://cp-dfir-console.onrender.com/) ·
+[Maintained repository](https://github.com/jayveervasava/DFIR-Framework-WebApp) ·
 [How to run](#how-to-run)
 
 </div>
@@ -48,7 +47,7 @@ events into incidents through an entity graph, maps every finding to **MITRE ATT
 
 All results are shown in one offline page, organised around the title of the work:
 collection, cross-platform correlation, cloud forensics, chain of custody, ATT&CK coverage, scalability and
-validation on real data. **[Open it live →](https://jayveerv.github.io/cross-platform-dfir-framework/dashboard.html)**
+validation on real data. **[Open the live console →](https://cp-dfir-console.onrender.com/)** (evaluation pages are inside the console)
 
 <p align="center"><img src="docs/images/console.png" width="900" alt="Investigation console: mission control"></p>
 
@@ -60,9 +59,9 @@ validation on real data. **[Open it live →](https://jayveerv.github.io/cross-p
 
 ## Web console: upload evidence and investigate
 
-**[Try it live →](https://jayveerv.github.io/cross-platform-dfir-framework/)** No installation: the page loads the
+**[Try it live →](https://cp-dfir-console.onrender.com/)** The original no-install version of this page loaded the
 framework's own Python modules into the browser with [Pyodide](https://pyodide.org) (CPython compiled to
-WebAssembly) and runs the same intake → normalization → correlation → chain-of-custody → report pipeline there.
+WebAssembly) and ran the same intake → normalization → correlation → chain-of-custody → report pipeline there.
 **Evidence files are never uploaded**; they are analysed on the visitor's computer. Live triage, the INPUT folder
 and AWS collection read a real computer or AWS account, so they are only in the desktop version below.
 
